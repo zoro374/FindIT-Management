@@ -144,7 +144,11 @@ app_license = "mit"
 # 		"on_trash": "method"
 # 	}
 # }
-
+doc_events = {
+    "Match Report": {
+        "on_update": "my_custom_app.match_report.match_report.update_statuses",
+    }
+}
 # Scheduled Tasks
 # ---------------
 

@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "REP-.#####",
+ "creation": "2026-03-06 21:40:31.970856",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "lost_item",
+  "item_name",
+  "description",
+  "found_item",
+  "found_item_name",
+  "found_item_description",
+  "lost_item_photo",
+  "found_item_photo",
+  "hr_verification",
+  "status",
+  "employee"
+ ],
+ "fields": [
+  {
+   "fieldname": "lost_item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Lost Item",
+   "options": "Lost Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "found_item",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Found Item",
+   "options": "Found Item",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "lost_item.photo",
+   "fieldname": "lost_item_photo",
+   "fieldtype": "Attach Image",
+   "label": "Lost Item Photo"
+  },
+  {
+   "fetch_from": "found_item.photo",
+   "fieldname": "found_item_photo",
+   "fieldtype": "Attach Image",
+   "label": "Found Item Photo"
+  },
+  {
+   "default": "0",
+   "fieldname": "hr_verification",
+   "fieldtype": "Check",
+   "label": "HR Verification"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nMatched\nReturned"
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fetch_from": "lost_item.item_name",
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "label": "Item Name"
+  },
+  {
+   "fetch_from": "lost_item.description",
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description"
+  },
+  {
+   "fetch_from": "found_item.item_name",
+   "fieldname": "found_item_name",
+   "fieldtype": "Data",
+   "label": "Found Item Name"
+  },
+  {
+   "fetch_from": "found_item.description",
+   "fieldname": "found_item_description",
+   "fieldtype": "Data",
+   "label": "Found Item Description"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-09 15:41:27.339565",
+ "modified_by": "Administrator",
+ "module": "Premium car dealer Management",
+ "name": "Match Report",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

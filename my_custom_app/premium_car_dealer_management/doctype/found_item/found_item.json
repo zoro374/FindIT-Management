@@ -1,0 +1,113 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "FOU-.####",
+ "creation": "2026-03-06 19:16:53.658030",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "employee",
+  "found_item_name",
+  "found_description",
+  "found_date",
+  "found_location",
+  "photo",
+  "status",
+  "hr_received"
+ ],
+ "fields": [
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Found By",
+   "options": "Employee",
+   "reqd": 1
+  },
+  {
+   "fieldname": "found_date",
+   "fieldtype": "Date",
+   "label": "Found Date"
+  },
+  {
+   "fieldname": "found_location",
+   "fieldtype": "Data",
+   "label": "Found Location"
+  },
+  {
+   "fieldname": "photo",
+   "fieldtype": "Attach Image",
+   "label": "Photo"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nMatching\nReturned"
+  },
+  {
+   "default": "0",
+   "fieldname": "hr_received",
+   "fieldtype": "Check",
+   "label": "HR Received"
+  },
+  {
+   "fieldname": "found_item_name",
+   "fieldtype": "Data",
+   "label": "Found Item Name"
+  },
+  {
+   "fieldname": "found_description",
+   "fieldtype": "Small Text",
+   "label": "Found Description"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-03-09 15:01:14.569581",
+ "modified_by": "Administrator",
+ "module": "Premium car dealer Management",
+ "name": "Found Item",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Employee",
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR User",
+   "select": 1,
+   "share": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
