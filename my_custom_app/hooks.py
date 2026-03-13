@@ -146,7 +146,10 @@ app_license = "mit"
 # }
 doc_events = {
     "Match Report": {
-        "on_update": "my_custom_app.match_report.match_report.update_statuses",
+        "on_update": [
+            "my_custom_app.match_report.match_report.update_statuses",
+            "my_custom_app.match_report.match_report.update_match_report"
+        ]
     }
 }
 # Scheduled Tasks

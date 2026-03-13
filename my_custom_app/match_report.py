@@ -27,4 +27,8 @@ def update_statuses(doc, method=None):
         if doc.found_item:
             frappe.db.set_value("Found Item", doc.found_item, "status", "Returned")
         frappe.db.commit()
-           
+        
+        
+      
+        
+
