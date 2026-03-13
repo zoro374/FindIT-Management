@@ -58,7 +58,8 @@
    "fieldname": "status",
    "fieldtype": "Select",
    "label": "Status",
-   "options": "Missing\nMatched\nReturned"
+   "options": "Missing\nMatched\nReturned",
+   "read_only": 1
   },
   {
    "fieldname": "matched_found_item",
@@ -70,7 +71,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-03-09 13:24:31.220407",
+ "modified": "2026-03-13 13:58:13.654368",
  "modified_by": "Administrator",
  "module": "Premium car dealer Management",
  "name": "Lost Item",
@@ -90,23 +91,26 @@
    "write": 1
   },
   {
-   "create": 1,
-   "email": 1,
-   "export": 1,
-   "print": 1,
-   "read": 1,
-   "report": 1,
-   "role": "Employee",
-   "share": 1
-  },
-  {
    "email": 1,
    "export": 1,
    "print": 1,
    "read": 1,
    "report": 1,
    "role": "HR User",
+   "select": 1,
    "share": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Employee User",
+   "select": 1,
+   "share": 1,
+   "write": 1
   }
  ],
  "row_format": "Dynamic",

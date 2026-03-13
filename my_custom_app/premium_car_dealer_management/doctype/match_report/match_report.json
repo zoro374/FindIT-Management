@@ -16,7 +16,9 @@
   "found_item_photo",
   "hr_verification",
   "status",
-  "employee"
+  "employee",
+  "matched_date",
+  "returned_date"
  ],
  "fields": [
   {
@@ -88,12 +90,22 @@
    "fieldname": "found_item_description",
    "fieldtype": "Data",
    "label": "Found Item Description"
+  },
+  {
+   "fieldname": "matched_date",
+   "fieldtype": "Date",
+   "label": "Matched Date"
+  },
+  {
+   "fieldname": "returned_date",
+   "fieldtype": "Date",
+   "label": "Returned Date"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-03-09 15:41:27.339565",
+ "modified": "2026-03-13 14:49:31.472742",
  "modified_by": "Administrator",
  "module": "Premium car dealer Management",
  "name": "Match Report",
@@ -120,6 +132,18 @@
    "read": 1,
    "report": 1,
    "role": "HR User",
+   "select": 1,
+   "share": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HR Manager",
+   "select": 1,
    "share": 1
   }
  ],
